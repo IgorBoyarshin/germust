@@ -785,7 +785,7 @@ struct Germust {
 
 const NEW_DB_PATH: &str = "./db/new.json";
 const NEW_DB_FAILED_PATH: &str = "./db/new_failed.json";
-const BATCH_SIZE: usize = 10;
+const BATCH_SIZE: usize = 20;
 
 impl Germust {
     fn new(_cc: &eframe::CreationContext<'_>) -> Self {
